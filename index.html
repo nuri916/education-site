@@ -2,15 +2,14 @@
 <html lang="kk">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#11142a">
+<meta name="theme-color" content="#f8f9fc">
 <link rel="icon" type="image/svg+xml" href="favicon.svg"><meta name="description" content="Математиканы оқыту әдістемесі бойынша интерактивті электрондық оқулық">
 <title>Математиканы оқыту әдістемесі – интерактивті электрондық оқулық</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="dashboard.css">
 </head>
 <body>
-<div class="app-shell">
+<div class="app-shell" id="app-shell" hidden>
 <aside class="sidebar" id="sidebar">
 <a class="brand" href="#home" aria-label="Басты бет"><span class="brand-mark">∑</span><span><b>Әдістеме</b><small>ИНТЕРАКТИВТІ ОҚУЛЫҚ</small></span></a>
 <div class="side-label">ОҚУ БАҒДАРЛАМАСЫ</div><nav id="week-nav" class="week-nav" aria-label="Лекциялар"></nav>
@@ -18,9 +17,9 @@
 <div class="sidebar-bottom"><div class="mini-progress"><div class="row"><span>Жалпы прогресс</span><b id="side-progress">0%</b></div><div class="progress-track"><i id="side-progress-bar"></i></div><small id="side-done">0 / 15 лекция</small></div><button class="theme-toggle" id="theme-toggle"><span>◐</span> Тақырыпты ауыстыру</button></div>
 </aside>
 <main class="main-area">
-<header class="topbar"><button class="mobile-menu" id="mobile-menu" aria-label="Мәзір">☰</button><div class="crumb"><span>ОҚУ ПОРТАЛЫ</span><b>/</b><strong id="crumb-current">Басты бет</strong></div><div class="top-actions"><label class="search"><span>⌕</span><input id="search-input" type="search" placeholder="Тақырып, ұғым іздеу…" aria-label="Іздеу"><kbd>⌘ K</kbd></label><button class="avatar" aria-label="Студент">Ә</button></div></header>
+<header class="topbar"><button class="mobile-menu" id="mobile-menu" aria-label="Мәзір">☰</button><div class="crumb"><span>ОҚУ ПОРТАЛЫ</span><b>/</b><strong id="crumb-current">Менің курстарым</strong></div><div class="top-actions"><button class="dashboard-link" id="dashboard-link">Менің курстарым</button><label class="search"><span>⌕</span><input id="search-input" type="search" placeholder="Тақырып, ұғым іздеу…" aria-label="Іздеу"><kbd>⌘ K</kbd></label><select id="top-language" class="language-select" aria-label="Тілді таңдау"><option value="kk">KZ</option><option value="ru">RU</option><option value="en">EN</option></select><div class="profile-chip"><button class="avatar" aria-label="Студент">Ә</button><span id="top-user">Студент</span></div><button class="logout-btn" id="logout-btn">Шығу</button></div></header>
 <div id="content" class="content"></div>
-<footer class="footer"><span>Математиканы оқыту әдістемесі</span><span>Дереккөзге негізделген оқу ортасы <i>✳</i></span></footer>
-</main></div><div id="toast" class="toast" role="status"></div>
+<footer class="footer"><span id="footer-name">Математиканы оқыту әдістемесі</span><span><span id="footer-tagline">Дереккөзге негізделген оқу ортасы</span> <i>✳</i></span></footer>
+</main></div><div id="toast" class="toast" role="status"></div><div id="auth-root" class="auth-root"></div>
 <script src="app.js"></script>
 </body></html>
