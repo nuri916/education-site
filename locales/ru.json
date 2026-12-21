@@ -2,10 +2,10 @@
   "language": "Выбрать язык",
   "loginTitle": "Войдите, чтобы продолжить обучение",
   "loginIntro": "Добро пожаловать на курс методики обучения математике.",
-  "loginLabel": "Логин или email",
-  "passwordLabel": "Пароль",
-  "loginButton": "Войти",
-  "forgot": "Забыли пароль?",
+  "loginLabel": "Login",
+  "passwordLabel": "Password",
+  "loginButton": "Sign in",
+  "forgot": "Forgot password?",
   "demoHint": "Демо-вход: student / 123456",
   "loginError": "Неверный логин или пароль.",
   "demoForgot": "В демо-версии восстановление пароля недоступно.",
@@ -101,5 +101,11 @@
   },
   "authorLabel": "Автор:",
   "brandTagline": "Интерактивный электронный учебник",
-  "loginKicker": "МПМ · 15 недель"
+  "loginKicker": "МПМ · 15 недель",
+  "signIn": "Sign In",
+  "signInIntro": "Log-in using the login and password from the invitation email",
+  "showPassword": "Показать пароль",
+  "hidePassword": "Скрыть пароль",
+  "loginPlaceholder": "Login",
+  "courseAbout": "О курсе"
 }

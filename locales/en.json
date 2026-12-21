@@ -2,7 +2,7 @@
   "language": "Choose language",
   "loginTitle": "Sign in to continue learning",
   "loginIntro": "Welcome to the Mathematics Teaching Methodology course.",
-  "loginLabel": "Login or email",
+  "loginLabel": "Login",
   "passwordLabel": "Password",
   "loginButton": "Sign in",
   "forgot": "Forgot password?",
@@ -101,5 +101,11 @@
   },
   "authorLabel": "Author:",
   "brandTagline": "Interactive electronic textbook",
-  "loginKicker": "MTM · 15 weeks"
+  "loginKicker": "MTM · 15 weeks",
+  "signIn": "Sign In",
+  "signInIntro": "Log-in using the login and password from the invitation email",
+  "showPassword": "Show password",
+  "hidePassword": "Hide password",
+  "loginPlaceholder": "Login",
+  "courseAbout": "About course"
 }
