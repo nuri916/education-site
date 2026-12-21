@@ -101,5 +101,10 @@
   },
   "authorLabel": "Author:",
   "brandTagline": "Interactive electronic textbook",
-  "loginKicker": "MTM · 15 weeks"
+  "loginKicker": "MTM · 15 weeks",
+  "signIn": "Sign in",
+  "signInIntro": "Enter the login and password from your invitation email",
+  "showPassword": "Show password",
+  "hidePassword": "Hide password",
+  "loginPlaceholder": "Login"
 }

@@ -101,5 +101,10 @@
   },
   "authorLabel": "Автор:",
   "brandTagline": "Интерактивный электронный учебник",
-  "loginKicker": "МПМ · 15 недель"
+  "loginKicker": "МПМ · 15 недель",
+  "signIn": "Войти",
+  "signInIntro": "Введите логин и пароль из письма-приглашения",
+  "showPassword": "Показать пароль",
+  "hidePassword": "Скрыть пароль",
+  "loginPlaceholder": "Логин"
 }
