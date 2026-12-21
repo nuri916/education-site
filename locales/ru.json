@@ -107,5 +107,6 @@
   "showPassword": "Показать пароль",
   "hidePassword": "Скрыть пароль",
   "loginPlaceholder": "Login",
-  "courseAbout": "О курсе"
+  "courseAbout": "О курсе",
+  "courseDeadline": "Срок обучения: 15 недель"
 }
