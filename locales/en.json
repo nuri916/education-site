@@ -107,5 +107,6 @@
   "showPassword": "Show password",
   "hidePassword": "Hide password",
   "loginPlaceholder": "Login",
-  "courseAbout": "About course"
+  "courseAbout": "About course",
+  "courseDeadline": "Course length: 15 weeks"
 }
