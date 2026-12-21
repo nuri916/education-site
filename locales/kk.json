@@ -1,15 +1,15 @@
 {
   "language": "Тілді таңдау",
   "loginTitle": "Оқуды жалғастыру үшін кіріңіз",
-  "signIn": "Жүйеге кіру",
-  "signInIntro": "Шақыру хатындағы логин мен құпиясөзді енгізіңіз",
+  "signIn": "Sign In",
+  "signInIntro": "Log-in using the login and password from the invitation email",
   "showPassword": "Құпиясөзді көрсету",
   "hidePassword": "Құпиясөзді жасыру",
   "loginIntro": "Математиканы оқыту әдістемесі курсына қош келдіңіз.",
-  "loginLabel": "Логин немесе email",
-  "passwordLabel": "Құпиясөз",
-  "loginButton": "Кіру",
-  "forgot": "Құпиясөзді ұмыттыңыз ба?",
+  "loginLabel": "Login",
+  "passwordLabel": "Password",
+  "loginButton": "Sign in",
+  "forgot": "Forgot password?",
   "demoHint": "Демоға кіру: student / 123456",
   "loginError": "Логин немесе құпиясөз қате.",
   "demoForgot": "Демо нұсқасында құпиясөзді қалпына келтіру қолжетімсіз.",
@@ -69,5 +69,6 @@
   "authorLabel": "Авторы:",
   "brandTagline": "Интерактивті электрондық оқулық",
   "loginKicker": "МОЖӘ · 15 апта",
-  "loginPlaceholder": "Логин"
+  "loginPlaceholder": "Login",
+  "courseAbout": "Курс туралы"
 }
