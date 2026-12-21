@@ -71,5 +71,14 @@
   "loginKicker": "МОЖӘ · 15 апта",
   "loginPlaceholder": "Login",
   "courseAbout": "Курс туралы",
-  "courseDeadline": "Оқу мерзімі: 15 апта"
+  "courseDeadline": "Оқу мерзімі: 15 апта",
+  "module": "Модуль",
+  "lessons": "дәріс",
+  "outline": "Жоспар",
+  "courseLength": "15 апталық курс",
+  "learningTrack": "Оқу курсы",
+  "passed": "Өтті",
+  "failed": "Өтпеді",
+  "downloadProgress": "Курс прогресін жүктеу",
+  "noCompletedItems": "Әзірге аяқталған дәріс не тапсырма жоқ"
 }

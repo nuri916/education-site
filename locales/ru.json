@@ -108,5 +108,14 @@
   "hidePassword": "Скрыть пароль",
   "loginPlaceholder": "Login",
   "courseAbout": "О курсе",
-  "courseDeadline": "Срок обучения: 15 недель"
+  "courseDeadline": "Срок обучения: 15 недель",
+  "module": "Модуль",
+  "lessons": "лекции",
+  "outline": "План",
+  "courseLength": "Курс на 15 недель",
+  "learningTrack": "Learning track",
+  "passed": "Пройдено",
+  "failed": "Не пройдено",
+  "downloadProgress": "Скачать прогресс курса",
+  "noCompletedItems": "Пока нет завершённых лекций или заданий"
 }
