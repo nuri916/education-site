@@ -81,3 +81,8 @@ body.dashboard-mode .lesson-thumb,body.dashboard-mode .completed-thumb{backgroun
 body.dashboard-mode .lesson-thumb:before{display:none}
 body.dashboard-mode .lesson-thumb span,body.dashboard-mode .lesson-thumb i{display:none}
 body.dashboard-mode .completed-thumb{font-size:0}
+
+/* Keep navigation and language controls on Materials, without the dashboard shortcut */
+body.dashboard-mode.materials-page .dashboard-link{display:none!important}
+body.dashboard-mode.materials-page .mobile-menu{display:inline-flex!important}
+body.dashboard-mode.materials-page .language-select{display:block!important;visibility:visible!important}
