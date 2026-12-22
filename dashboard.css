@@ -86,3 +86,7 @@ body.dashboard-mode .completed-thumb{font-size:0}
 body.dashboard-mode.materials-page .dashboard-link{display:none!important}
 body.dashboard-mode.materials-page .mobile-menu{display:inline-flex!important}
 body.dashboard-mode.materials-page .language-select{display:block!important;visibility:visible!important}
+
+/* Match the Materials top controls on My Courses */
+body.dashboard-mode.home-dashboard-page .mobile-menu{display:inline-flex!important}
+body.dashboard-mode.home-dashboard-page .language-select{display:block!important;visibility:visible!important}
