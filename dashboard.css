@@ -76,6 +76,8 @@ body.dashboard-mode .course-cover img{display:block;width:100%;height:100%;objec
 .course-detail-hero{background-image:linear-gradient(90deg,rgba(7,29,103,.96) 0%,rgba(7,29,103,.86) 40%,rgba(7,29,103,.34) 100%),url("assets/course-banner-gulzhan.png");background-size:cover,auto 260%;background-position:center,right center;background-repeat:no-repeat}
 .course-detail-hero .detail-teacher{display:none}
 
-/* Shared mathematics and education background across dashboard sections */
-body.dashboard-mode{background-color:#e8f7ff!important;background-image:linear-gradient(rgba(235,248,255,.78),rgba(235,248,255,.78)),url("assets/math-learning-background.png")!important;background-position:center center!important;background-size:cover!important;background-attachment:fixed!important}
-body.dashboard-mode .app-shell,body.dashboard-mode .main-area{background:transparent!important}
+/* Use the supplied math illustration for weekly material thumbnails */
+body.dashboard-mode .lesson-thumb,body.dashboard-mode .completed-thumb{background-image:url("assets/math-learning-background.png")!important;background-position:center!important;background-size:cover!important;color:transparent!important}
+body.dashboard-mode .lesson-thumb:before{display:none}
+body.dashboard-mode .lesson-thumb span,body.dashboard-mode .lesson-thumb i{display:none}
+body.dashboard-mode .completed-thumb{font-size:0}
