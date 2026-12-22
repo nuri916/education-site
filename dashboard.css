@@ -65,3 +65,9 @@ body.dashboard-mode .mobile-menu{position:fixed;z-index:31;top:12px;left:12px;di
 .week-link.is-locked,.week-card.is-locked,.lesson-row.is-locked{opacity:.55;cursor:not-allowed}.course-item:disabled,.lesson-row button:disabled{opacity:.5;cursor:not-allowed}.read-checkpoint{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:18px 0 28px;padding:18px 20px;border:1px solid var(--dash-line);border-radius:14px;background:var(--dash-surface,#fff);box-shadow:0 7px 20px #14244a0b}.read-checkpoint p{margin:0;color:var(--dash-muted,#727b8b);font-size:12px;line-height:1.6}.read-complete{font-weight:700;color:#258663}.lecture-read-state{font-size:11px;color:#62708a}.material-download:disabled{opacity:.62;cursor:not-allowed}@media(max-width:760px){.read-checkpoint{display:grid;gap:10px;padding:14px}.read-checkpoint .btn{width:100%;justify-content:center}.lecture-read-state{display:block}}
 
 @media(max-width:760px){body.dashboard-mode .content{padding-top:62px!important}}
+
+/* Course dashboard banner supplied for the course card */
+body.dashboard-mode .course-cover{display:block;width:100%;height:auto;aspect-ratio:3/1;padding:0;border:0;border-radius:14px 14px 0 0;background:#153fbd;line-height:0}
+body.dashboard-mode .course-cover:before,body.dashboard-mode .course-cover:after{display:none}
+body.dashboard-mode .course-cover img{display:block;width:100%;height:100%;object-fit:cover}
+@media(max-width:760px){body.dashboard-mode .mobile-course-head{padding-left:44px}body.dashboard-mode .course-cover{aspect-ratio:3/1}}
